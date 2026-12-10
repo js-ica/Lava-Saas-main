@@ -1,0 +1,92 @@
+# LavaSaaS
+
+![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3.4%2B-0175C2?logo=dart&logoColor=white)
+![Status](https://img.shields.io/badge/status-prototype-orange)
+
+LavaSaaS is a Flutter prototype for a modern school management platform. It combines a public school website with dedicated portal experiences for administrators, teachers, parents, and students.
+
+## What is included
+
+- School landing page with admissions, academics, school statistics, and portal login entry points.
+- Role-based portal navigation for five school community roles.
+- Admin dashboard for enrolment, staff, and school operations.
+- Class teacher dashboard for attendance and class records.
+- Subject teacher dashboard for assessments and score submission.
+- Parent dashboard for student progress and report cards.
+- Student dashboard for timetables, assignments, and schedules.
+- Light and dark theme support across the application.
+
+## Screens and roles
+
+| Role | Main experience |
+| --- | --- |
+| Principal / Admin | School-wide oversight and administration |
+| Class Teacher | Attendance, class records, and term reports |
+| Subject Teacher | Subject assessments and score submission |
+| Parent | Child progress and report cards |
+| Student | Timetable, assignments, and school schedules |
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.x
+- Dart SDK `3.4.3` or newer
+- A supported Flutter target such as Chrome, Android, iOS, Windows, macOS, or Linux
+
+### Run locally
+
+```bash
+git clone https://github.com/<your-account>/Lava-Saas.git
+cd Lava-Saas
+flutter pub get
+flutter run
+```
+
+For a browser build:
+
+```bash
+flutter run -d chrome
+```
+
+## Quality checks
+
+Run the analyzer and test suite before opening a pull request:
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Project structure
+
+```text
+lib/
+├── main.dart
+├── app/theme/              # Shared application theme
+└── features/portal/
+    ├── landing/            # Public school landing page
+    ├── auth/               # Portal login and role routing
+    ├── admin/              # Administrator experience
+    ├── class_teacher/      # Class teacher experience
+    ├── subject_teacher/    # Subject teacher experience
+    ├── parent/             # Parent experience
+    ├── student/            # Student experience
+    └── data/               # Repository and data access layer
+```
+
+## Current scope
+
+This repository is a front-end prototype. Authentication, persistence, API integration, and production deployment are not yet implemented. The portal data currently uses local sample values so each role can be explored without a backend.
+
+## Contributing
+
+1. Create a feature branch.
+2. Make focused changes and add or update tests where appropriate.
+3. Run `flutter analyze` and `flutter test`.
+4. Open a pull request with a short description and screenshots for UI changes.
+
+## License
+
+No license has been selected for this project yet.
